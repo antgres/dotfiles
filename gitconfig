@@ -29,3 +29,5 @@
 	enabled = true
 [includeIf "hasconfig:remote.*.url:*gitlab*.dev.ifm:*/**"]
     path = ~/.gitconfig.ifm
+[init]
+	defaultBranch = main
